@@ -1,3 +1,8 @@
+
+     body {
+      font-family: Arial, sans-serif; /* Fallback to generic sans-serif if Arial is unavailable */
+    }
+    
 body {
     background: #cccccc; 
     width: 21.6cm;
@@ -94,3 +99,19 @@ body {
   .leftPanel h3{
     color:aliceblue;
   }
+
+.degree{
+  font-size: larger;
+}
+
+.contact p{
+    line-height: 1.5;
+}
+
+.internship p{
+    line-height: 0.5;
+}
+
+#ul li{
+     list-style-type: none;
+}
